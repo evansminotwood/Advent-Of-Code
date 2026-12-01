@@ -10,7 +10,7 @@ They're run, timed and complexity-checked with [aoc-runner](https://github.com/e
 
 | Day | Puzzle | Part 1 | Part 2 |
 |----:|--------|:------:|:------:|
-| 1 | [Day 1](https://adventofcode.com/2026/day/1) | | |
+| 1 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ |
 
 ### 2025
 
