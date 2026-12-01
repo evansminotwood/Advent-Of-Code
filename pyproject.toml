@@ -1,0 +1,14 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "My Advent of Code 2026 solutions, run with aoc-runner"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "aoc-runner",
+]
+
+[tool.uv.sources]
+aoc-runner = { git = "https://github.com/evansminotwood/Advent-Of-Code-Solution-Runner" }
