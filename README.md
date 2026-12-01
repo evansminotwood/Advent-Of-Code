@@ -12,6 +12,17 @@ They're run, timed and complexity-checked with [aoc-runner](https://github.com/e
 |----:|--------|:------:|:------:|
 | 1 | [Day 1](https://adventofcode.com/2026/day/1) | | |
 
+### 2025
+
+| Day | Puzzle | Part 1 | Part 2 |
+|----:|--------|:------:|:------:|
+| 1 | [Day 1](https://adventofcode.com/2025/day/1) | ⭐ | ⭐ |
+| 2 | [Day 2](https://adventofcode.com/2025/day/2) | ⭐ | ⭐ |
+| 3 | [Day 3](https://adventofcode.com/2025/day/3) | ⭐ | ⭐ |
+| 4 | [Day 4](https://adventofcode.com/2025/day/4) | ⭐ | ⭐ |
+| 5 | [Day 5](https://adventofcode.com/2025/day/5) | ⭐ | ⭐ |
+| 6 | [Day 6](https://adventofcode.com/2025/day/6) | ⭐ | |
+
 ## Running
 
 Requires [uv](https://docs.astral.sh/uv/).
