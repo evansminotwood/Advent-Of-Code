@@ -20,7 +20,7 @@ dev = [{ name = "aoc-runner", git = "https://github.com/evansminotwood/Advent-Of
 [[package]]
 name = "aoc-runner"
 version = "0.1.0"
-source = { git = "https://github.com/evansminotwood/Advent-Of-Code-Solution-Runner#187b428632f6c5326063f320daff1ace356936ba" }
+source = { git = "https://github.com/evansminotwood/Advent-Of-Code-Solution-Runner#24ed331ddcfb216cd205b56fb515e40371ebb33e" }
 dependencies = [
     { name = "numpy" },
     { name = "python-dotenv" },
